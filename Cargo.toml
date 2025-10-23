@@ -1,0 +1,11 @@
+[package]
+name = "rust-ascii"
+version = "0.1.0"
+edition = "2024"
+description = "Моя первая красивая утилита на Rust"
+authors = ["Lewis <email@example.com>"]
+
+[dependencies]
+colored = "2.1"
+clap = { version = "4.4", features = ["derive"] }
+
